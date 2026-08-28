@@ -1,0 +1,17 @@
+{
+  "name": "Kasa Pro",
+  "install": "python3 -m pip install --break-system-packages -r requirements.txt",
+  "terminals": [
+    {
+      "name": "streamlit",
+      "command": "python3 -m streamlit run streamlit_app.py --server.port 8501 --server.address 0.0.0.0 --server.headless true",
+      "description": "Runs the Kasa Pro Streamlit app on port 8501."
+    }
+  ],
+  "ports": [
+    {
+      "name": "streamlit",
+      "port": 8501
+    }
+  ]
+}
